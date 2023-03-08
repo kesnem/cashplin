@@ -1,0 +1,511 @@
+.btnGroup {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .btn {
+        font-family: sans-serif;
+        margin: 10px 10px;
+        border: 0;
+        border-radius: 0.25em;
+        background: initial;
+        background-color: #7066e0;
+        color: #fff;
+        font-size: 1em;
+        display: inline-block;
+        padding: 0.825em 1.1em;
+        transition: filter 0.3s ease;
+        &:hover {
+            filter: brightness(0.9);
+        }
+
+        &.btnDelete {
+            background-color: var(--red);
+        }
+        &.btnCancel {
+            background-color: rgb(48, 133, 214);
+        }
+    }
+}
+
+.modalStatusContainer {
+    .modalStatusContainerButtons {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 35px 0;
+
+        .item {
+            label {
+                display: flex;
+                flex-direction: row-reverse;
+                justify-content: center;
+                align-items: center;
+                cursor: pointer;
+                span {
+                    display: block;
+                    font-size: 16px;
+                    font-weight: 500;
+                    padding: 0 5px;
+                }
+                .checkmarkRed {
+                    width: 25px !important;
+                    height: 25px !important;
+                    background-color: #fff;
+                    border: 3px solid #c4c4c4;
+                    border-radius: 12.25px;
+                    background: var(--red);
+                }
+                .checkmarkGreen {
+                    width: 25px !important;
+                    height: 25px !important;
+                    background-color: #fff;
+                    border: 3px solid #c4c4c4;
+                    border-radius: 12.25px;
+                    background: var(--green);
+                }
+                .checkmarkYellow {
+                    width: 25px !important;
+                    height: 25px !important;
+                    background-color: #fff;
+                    border: 3px solid #c4c4c4;
+                    border-radius: 12.25px;
+                    background: var(--yellow);
+                }
+
+                input[type="radio"] {
+                    position: absolute;
+                    opacity: 0;
+                    cursor: pointer;
+                }
+
+                .green {
+                    color: var(--green);
+                }
+                .yellow {
+                    color: var(--yellow);
+                }
+                .red {
+                    color: var(--red);
+                }
+            }
+        }
+    }
+}
+
+.container {
+    margin: 50px 200px;
+    font-family: sans-serif;
+
+    details {
+        margin-bottom: 1.5rem;
+
+        &[open] {
+            margin-bottom: 0;
+        }
+    }
+
+    @media (min-width: 768px) {
+        details[open] > div > p {
+            opacity: 0;
+            animation-name: showContent;
+            animation-duration: 0.6s;
+            animation-delay: 0.2s;
+            animation-fill-mode: forwards;
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        details[open] > summary {
+            border-radius: 15px 15px 0 0;
+        }
+
+        details[open] > div {
+            animation-name: slideDown;
+            animation-duration: 0.3s;
+            animation-fill-mode: forwards;
+
+            border-radius: 0 0 15px 15px;
+        }
+
+        details[open] > div > img {
+            opacity: 0;
+            height: 100%;
+            margin: 0;
+            animation-duration: 0.3s;
+            animation-delay: 0.15s;
+            animation-fill-mode: forwards;
+        }
+    }
+
+    @keyframes slideDown {
+        from {
+            opacity: 0;
+            height: 0;
+            padding: 0;
+        }
+
+        to {
+            opacity: 1;
+            height: var(--contentHeight);
+            padding: 20px;
+        }
+    }
+
+    .sumary {
+        display: flex;
+        justify-content: space-around;
+        margin: 0;
+        box-shadow: 0px 4px 10px rgba(19, 46, 80, 0.18);
+        border-radius: 12px;
+        padding: 25px;
+        cursor: pointer;
+
+        input {
+            cursor: pointer;
+        }
+
+        .row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+
+            span:not(.status) {
+                opacity: 0.6;
+            }
+
+            &:nth-child(4) {
+                width: 30px;
+                justify-content: flex-end;
+            }
+        }
+
+        h5 {
+            margin: 0;
+            color: #711bb5;
+            font-size: 16px;
+            font-weight: 600;
+            font-family: "Poppins", sans-serif;
+        }
+
+        span {
+            margin: 0 10px;
+            font-family: "Poppins", sans-serif;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .maxSize {
+            span {
+                width: 230px;
+                overflow: hidden;
+                // text-overflow: ellipsis;
+
+                &.minorSize {
+                    width: 143px;
+                }
+            }
+        }
+
+        .status {
+            padding: 13px;
+            border-radius: 50px;
+
+            &#red {
+                background-color: var(--red);
+            }
+
+            &#yellow {
+                background-color: var(--yellow);
+            }
+
+            &#green {
+                background-color: var(--green);
+            }
+
+            &#grey {
+                background-color: var(--gray200);
+            }
+        }
+
+        /*  Dropwdown Menu (opções) */
+
+        .dropdown {
+            position: relative;
+
+            pointer-events: stroke;
+            #chooseLocale {
+                display: flex;
+                align-items: center;
+                &.optionIcon {
+                    justify-content: center;
+                    padding: 1px;
+                    width: 30px;
+                    height: auto;
+                    border-radius: 100%;
+                    cursor: pointer;
+                    transition: background 0.3s ease;
+
+                    // &:hover {
+                    //     background: #c2c2c2;
+                    // }
+                }
+            }
+
+            #open {
+                display: block;
+                padding: 1rem;
+                z-index: 20 !important;
+            }
+
+            .dropdownContent {
+                pointer-events: none;
+                display: none;
+                position: absolute;
+                background: #ffffff;
+                border: 1px solid #f4f4f4;
+                box-sizing: border-box;
+                box-shadow: 3px 4px 6px rgba(120, 120, 120, 0.25);
+                border-radius: 0px 10px 10px 10px;
+                top: 36px;
+                min-width: 130px;
+
+                &.statusDropdown {
+                    border-radius: 10px;
+                    top: 80px;
+                    right: -40px;
+                    width: 200px;
+
+                    .optionsStats {
+                        max-width: 100%;
+                        min-height: 50px;
+                        display: flex;
+                        align-items: center;
+                        font-size: 15px;
+                        cursor: pointer;
+                        pointer-events: all !important;
+                        .status {
+                            width: 25px;
+                            height: 25px;
+                            border-radius: 100%;
+                            margin-right: 5px;
+                        }
+                    }
+                }
+
+                li {
+                    list-style: none;
+
+                    button {
+                        background: transparent;
+                        border: 0px;
+                        font-family: sans-serif;
+                        margin: 5px;
+                        font-size: 14px;
+                        pointer-events: all;
+
+                        &:hover {
+                            text-decoration: underline;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .infoMore {
+        background-color: #f0f0f0;
+        box-shadow: 0px 4px 10px rgba(19, 46, 80, 0.18);
+        border-radius: 0px 0px 12px 12px;
+        padding: 25px;
+        margin-bottom: 2rem;
+        .info {
+            display: flex;
+            justify-content: space-around;
+
+            .row {
+                width: 100%;
+                display: flex;
+                align-items: center;
+
+                .rowEqual {
+                    max-width: 400px;
+                    text-overflow: ellipsis;
+                    white-space: nowrap;
+                }
+            }
+
+            h5,
+            span {
+                margin: 10px;
+                color: #711bb5;
+                font-size: 16px;
+                font-weight: 500;
+                text-align: center;
+                font-family: "Poppins", sans-serif;
+            }
+            span {
+                color: var(--black200);
+                width: 150px;
+                opacity: 0.6;
+            }
+        }
+    }
+
+    .sumary,
+    .infoMore {
+        input {
+            border: none;
+            background: none;
+            font-size: 16px;
+            margin: 0 10px;
+            font-weight: 400;
+            font-family: "Epilogue", sans-serif;
+            outline: none;
+
+            &:disabled {
+                color: var(--black200);
+            }
+
+            &.active {
+                border-bottom: 2px solid black;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .container {
+        margin: 20px 24px;
+        position: relative;
+
+        .infoMore {
+            .info {
+                flex-direction: column;
+
+                h5,
+                input,
+                span {
+                    font-size: 14px !important;
+                    margin: 0;
+                }
+
+                h5 {
+                    margin-right: 8px;
+                }
+            }
+        }
+
+        .sumary {
+            font-size: 14px;
+
+            flex-direction: column;
+
+            .row {
+                flex-direction: row;
+                justify-content: flex-start;
+
+                & + .row {
+                    margin-top: 12px;
+                }
+
+                &:nth-child(4) {
+                    position: absolute;
+                    margin: -25px;
+                    right: 77px;
+                    width: 30px;
+
+                    span {
+                        margin: 0;
+                    }
+                }
+
+                input {
+                    text-align: center;
+                    font-size: 14px;
+                }
+            }
+
+            .dropdown {
+                #chooseLocale {
+                    &.optionIcon {
+                        justify-content: flex-end;
+                        width: 30px;
+                        float: right;
+                        top: -48px;
+                        position: relative;
+
+                        &:hover {
+                            background: unset;
+                        }
+                    }
+                }
+
+                #open {
+                    right: 10px;
+                    top: 0;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .container {
+        .sumary {
+            padding: 25px 15px 0;
+
+            h5,
+            span {
+                font-size: 14px;
+                line-height: 21px;
+            }
+
+            span {
+                margin: 0 5px;
+            }
+
+            .row {
+                &:nth-child(4) {
+                    margin: 0;
+                    right: 13px;
+                    top: 100px;
+                }
+            }
+
+            .dropdown {
+                #chooseLocale {
+                    &.optionIcon {
+                        top: -95px;
+                        right: 8px;
+                    }
+                }
+
+                #open {
+                    top: -65px;
+                }
+            }
+
+            .status {
+                width: 20px;
+                height: 20px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .container {
+        .infoMore {
+            padding: 10px;
+            margin-bottom: 0;
+
+            .info {
+                span {
+                    margin: 0;
+                }
+            }
+        }
+    }
+}

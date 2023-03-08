@@ -1,0 +1,79 @@
+.section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 320px;
+  margin-bottom: 367px;
+  padding-right: 48px;
+
+  img {
+    padding: 8px;
+  }
+
+  @media (max-width: 768px) {
+    margin: 80px 0;
+    padding: 0 16px;
+    flex-direction: column;
+    margin-bottom: 0;
+
+    img {
+      width: 80%;
+      padding-top: 30px;
+    }
+  }
+}
+
+.whyHire {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: right;
+  max-width: 60%;
+  margin-top: 118px;
+  margin-left: 0;
+
+  h2,
+  p {
+    color: var(--white);
+  }
+  
+  > div {
+    background-color: var(--purple90);
+    border-radius: 0px 190px 190px 0px;
+    padding-right: 110px;
+
+    div {
+      margin-left: 105px;
+      padding: 88px 0;
+    }
+  }
+
+  @media (max-width: 768px) {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100%;
+
+    h2,
+    p {
+      color: var(--black);
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 56px;
+    }
+
+    > div {
+      background-color: rgba(0, 0, 0, 0);
+      margin: 0;
+      padding: 0 16px;
+
+      div {
+        margin: 0;
+        padding: 0;
+      }
+    }
+  }
+}

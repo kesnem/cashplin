@@ -1,0 +1,103 @@
+// --medium-window (max-width: 768px);
+.flex {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.section {
+  margin-top: 337px;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1440px;
+  padding: 0 48px;
+
+  img {
+    width: 55%;
+    min-width: 360px;
+    max-width: 100%;
+    margin-top: -60px;
+  }
+
+  @media (max-width: 768px) {
+    // 127 is header height
+    margin-top: calc(127px + 66px);
+    flex-direction: column;
+
+    img {
+      width: 100%;
+      margin-bottom: 73px;
+      height: 192px;
+    }
+
+    h1 {
+      margin-bottom: 24px;
+      text-align: center;
+      font-size: 22px;
+      line-height: 32px;
+      font-weight: 500;
+    }
+    
+    p {
+      text-align: center;
+      font-size: 18px;
+      line-height: 22px;
+    }
+  }
+
+  main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    max-width: 880px;
+    color: var(--black200);
+  }
+}
+
+.btnMain {
+  margin-top: 24px;
+  display: flex;
+  left: 0;
+  button {
+    background: var(--secondary);
+    width: 309px;
+    height: 60px;
+    border-radius: 40px;
+    border: transparent;
+    font-family: "Epilogue";
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--white200);
+
+    &:hover {
+      background: var(--primary)
+    }
+  }
+}
+
+@media (max-width: 768px) {
+
+  .btnMain {
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+
+    button {
+      background: var(--secondary);
+      width: 120px;
+      height: 30px;
+      border-radius: 84px;
+      border: transparent;
+      font-family: "Epilogue";
+      font-weight: 500;
+      font-size: 12px;
+      color: var(--white200);
+    }
+    padding: 16px;
+  }
+}

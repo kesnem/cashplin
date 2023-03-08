@@ -1,0 +1,116 @@
+.contentModal {
+    .row {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+
+        button {
+            border: 0;
+            background-color: transparent;
+            span {
+                color: #333333;
+                font-family: sans-serif;
+                font-size: 25px;
+                font-weight: 700;
+            }
+        }
+    }
+    h3 {
+        text-align: center;
+        color: #6d728a;
+        font-family: "Montserrat", sans-serif;
+        font-style: normal;
+        font-weight: 500;
+        font-size: 24px;
+        line-height: 29px;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        margin-top: 10px;
+
+        label {
+            font-family: "Montserrat", sans-serif;
+            font-style: normal;
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 22px;
+            color: #6d728a;
+        }
+        input {
+            margin: 10px 0px;
+            background-color: #f3f3f3;
+            border: 0;
+            padding: 15px;
+            border-radius: 6px;
+            outline: none;
+            font-family: "Montserrat";
+            font-style: normal;
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 22px;
+            color: #333;
+        }
+        select {
+            margin: 10px 0px;
+            background-color: #f3f3f3;
+            border: 0;
+            padding: 15px;
+            border-radius: 6px;
+            outline: none;
+            font-family: "Montserrat", sans-serif;
+            font-style: normal;
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 22px;
+        }
+        .confirm {
+            background-color: #80e98a;
+            color: #fff;
+            cursor: pointer;
+            font-family: "Montserrat", sans-serif;
+            font-style: normal;
+            font-weight: 600;
+            font-size: 18px;
+            line-height: 22px;
+
+            &:hover {
+                background-color: var(--secondary2);
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .contentModal {
+        h3 {
+            font-size: 20px;
+            line-height: 24px;
+        }
+
+        form {
+            margin-top: 36px;
+
+            label {
+                font-size: 16px;
+                line-height: 20px;
+            }
+
+            input {
+                font-size: 12px;
+                line-height: 15px;
+            }
+
+            select {
+                font-size: 12px;
+                line-height: 15px;
+            }
+
+            .confirm {
+                font-size: 16px;
+                line-height: 20px;
+            }
+        }
+    }
+}

@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --white: #ffffff;
+    --whiteBody: #f7f7f7;
+    --white200: #fcfcfc;
+    --white300: #eeeeee;
+    --black: #111125;
+    --black100: #000000;
+    --black200: #1c1c1c;
+    --black300: #383838;
+    --preto50: #454545;
+    --gray0: #4b4b4b;
+    --gray100: #e5e5e5;
+    --gray200: #e0e0e0;
+    --gray300: #ededed;
+    --text-simulator: #6d728a;
+    --Greenz: #00e676;
+    --purple-10: #bca4d0;
+    --purple-30: #bca4d0;
+    --purple100: #a076c0;
+    --purple90: #691fa4;
+    --purple70: #691fa4;
+    --primary: #8303a6;
+    --secondary2: #2ebd3d;
+    --secondary: #7ed957;
+    --red: #ff4f4f;
+    --green: #62e28e;
+    --yellow: #ffd84f;
+}
+
+@media (max-width: 1080px) {
+    html {
+        font-size: 93.75%;
+    }
+}
+@media (max-width: 720px) {
+    html {
+        font-size: 87.5%;
+    }
+}
+
+html,
+body,
+div#__next {
+    width: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--whiteBody);
+    color: var(--gray700);
+    width: 100%;
+    height: 100vh;
+    font-family: "Montserrat", sans-serif;
+}
+body,
+input,
+textarea,
+select,
+button {
+    font-family: "Montserrat", sans-serif;
+    // font-family: 'MuseoModerno', sans-serif;
+}
+
+button {
+    cursor: pointer;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+h1,
+h2 {
+    font-size: 56px;
+    font-family: "Poppins";
+    font-weight: 500;
+    line-height: 57.4px;
+    color: var(--black200);
+
+    @media (max-width: 768px) {
+        font-size: 28px;
+        line-height: 32px;
+    }
+}
+
+p {
+    font-family: "Montserrat", "Poppins", sans-serif;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 53px;
+
+    @media (max-width: 768px) {
+        font-size: 18px;
+        line-height: 22px;
+    }
+}
+
+.spinner {
+    background-color: transparent;
+    width: 20px;
+    height: 20px;
+    margin: 0 auto;
+    border-radius: 100%;
+    border: 3px solid var(--primary);
+    border-left-color: var(--white);
+    animation: rotate 1s ease infinite;
+}
+
+.inputArea {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+    input {
+        background: var(--gray100);
+        width: 370px;
+        height: 50px;
+        border-radius: 6px;
+        border: transparent;
+        outline: none;
+        font-family: "Epilogue";
+        font-size: 14px;
+        color: var(--primary);
+        padding-left: 1rem;
+    }
+    label {
+        font-family: "Epilogue";
+        font-size: 14px;
+        color: var(--primary);
+        margin-bottom: 12px;
+        margin-top: 37px;
+        font-weight: 500;
+    }
+}
+
+.arrow {
+    width: 20px;
+    height: 30px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+    &.right {
+        background-image: url("/arrowRight.svg");
+    }
+    &.left {
+        background-image: url("/arrowLeft.svg");
+    }
+}
+.carousel {
+    .control-dots {
+        display: flex !important;
+        flex-direction: row !important;
+        .dot {
+            align-self: flex-start !important;
+            width: 48px !important;
+            height: 5px !important;
+            border-radius: 0 !important;
+            background: var(--primary) !important;
+        }
+    }
+}
+.carousel {
+    .carousel-status {
+        display: none;
+    }
+}
+// .carousel{
+//   .control-arrow, .carousel.carousel-slider{
+//     .control-arrow{
+//       display: none
+//     }
+//   }
+// }
+
+.carousel {
+    .control-next.control-arrow {
+        display: none;
+    }
+    .control-prev.control-arrow {
+        display: none;
+    }
+}
+.customToast {
+    background: transparent !important;
+}
+
+@keyframes rotate {
+    to {
+        transform: rotate(360deg);
+    }
+
+    from {
+        transform: rotate(0);
+    }
+}
+
+@-webkit-keyframes rotate {
+    to {
+        transform: rotate(360deg);
+    }
+
+    from {
+        transform: rotate(0);
+    }
+}
+
+@media screen and (max-width: 630px) {
+    .carousel {
+        .control-dots {
+            display: flex !important;
+            flex-direction: row !important;
+            justify-content: center;
+            .dot {
+                align-self: center !important;
+                justify-content: center;
+                width: 48px !important;
+                height: 5px !important;
+                border-radius: 0 !important;
+                background: var(--primary) !important;
+            }
+        }
+    }
+}

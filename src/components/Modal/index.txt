@@ -1,0 +1,67 @@
+import { Field } from "../Fields";
+import { useState } from "react";
+import Styles from "./Modal.module.scss";
+
+
+export default function Modal(){
+
+
+	// Constante que instancia vareáveis a serem tratadas com useState.
+	// Entre ({}) após o useState, estão os valores iniciais de cada input.
+	const [content, setContent] = useState({
+		email: "",
+		phone: "",
+		cpf: "",
+	});
+
+	// Constante que renova os valores do setContent de acordo com valores digitados em inputs.
+	const onChangeInput = (event) => setContent({...content, [event.target.name]: event.target.value});
+
+	
+
+	// Esta função recolhe as informações dos inputs e das constantes a cima.
+	// Em seguida cria uma conexão com a api do  banco de dados e lhe manda tais informações.
+
+	const HandleSubmit = async event => {
+		event.preventDefault();
+		try{
+			await fetch("http://333/contact", {
+				method: "POST",
+				body: JSON.stringify(content),
+				headers: {"content-type": "aplication/json"}
+			});
+		}catch(err){
+			console.log(content)
+			alert("Algo deu errado, tente novamente!");
+		}
+	}	
+
+	return(
+		<div className={Styles.container}>
+			<div className={Styles.modal}>
+				<div className={Styles.close}>
+					<span className={Styles.line}></span>
+					<span className={Styles.line2}></span>
+				</div>
+				<h1>Preencha os campos a baixo e veja propostas</h1>
+				<form onSubmit={HandleSubmit} className={Styles.forms}>
+					<div className={Styles.camp}>
+						<label htmlFor="email">E-mail</label>
+						<Field type="text" name="email" onChange={onChangeInput} value={content.email}/>
+					</div>
+					<div className={Styles.camp}>
+						<label htmlFor="phone">Telefone</label>
+						<Field type="number"  name="phone" onChange={onChangeInput}  value={content.phone}/>
+					</div>
+					<div className={Styles.camp}>
+						<label htmlFor="cpf">CPF</label>
+						<Field type="number"  name="cpf" onChange={onChangeInput}  value={content.cpf}/>
+						{/* <span>cpf invalido!</span> */}
+					</div>
+					<button type="submit">Ver Propostas</button>
+				</form>
+			</div>
+		</div>
+	);
+}
+

@@ -1,0 +1,331 @@
+.mainLogin {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 20px;
+
+    .login {
+        background: var(--white200);
+        min-height: 513px;
+        width: 520px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        margin: 0 auto;
+        border-radius: 12px;
+        justify-content: center;
+        font-family: "Epilogue", sans-serif;
+        color: var(--primary);
+        border: 2px solid #e4e4e4;
+        box-shadow: 0px 4px 10px rgba(19, 46, 80, 0.18);
+        border-radius: 12px;
+
+        &#forgot {
+            width: 520px;
+            min-height: 484px;
+            text-align: center;
+            position: relative;
+            padding: 1.5rem;
+
+            label {
+                font-family: "Montserrat", sans-serif;
+                font-style: normal;
+                font-weight: 500;
+                font-size: 18px;
+                line-height: 22px;
+                display: flex;
+                align-items: center;
+                color: #6d728a;
+
+                @media (max-width: 500px) {
+                    font-size: 16px;
+                    line-height: 22px;
+                }
+            }
+
+            p {
+                font-size: 16px;
+                font-weight: 500;
+            }
+        }
+
+        #bar {
+            display: none;
+            max-width: 280px;
+            height: 3px;
+            background-color: var(--primary);
+            border-radius: 35px;
+            margin: 0 auto;
+
+            margin-bottom: 31px;
+        }
+
+        h4 {
+            font-family: "Montserrat", sans-serif;
+            font-style: normal;
+            font-weight: 500;
+            font-size: 24px;
+            line-height: 29px;
+            display: flex;
+            color: #6d728a;
+
+            @media (max-width: 500px) {
+                font-size: 18px;
+                line-height: 22px;
+            }
+        }
+
+        img {
+            height: 139px;
+        }
+
+        .formLogin {
+            margin-top: 20px;
+
+            @media (max-width: 500px) {
+                width: 95%;
+            }
+
+            .sendEmail {
+                // border: 1px solid blue;
+                padding-left: 20px;
+                font-family: "Montserrat", sans-serif;
+                font-style: normal;
+                font-weight: 500;
+                font-size: 16px;
+                line-height: 20px;
+                display: flex;
+                align-items: center;
+                color: #6d728a;
+            }
+
+            p {
+                margin-top: 20px;
+                font-family: "Montserrat", sans-serif;
+                font-style: normal;
+                font-weight: 500;
+                font-size: 16px;
+                line-height: 20px;
+                color: #6d728a;
+                text-align: center;
+            }
+
+            form {
+                display: flex;
+                flex-direction: column;
+                margin-top: 43px;
+
+                input[type^="text"],
+                select {
+                    background: var(--gray100);
+                    width: 370px;
+                    height: 50px;
+                    border-radius: 6px;
+                    border: transparent;
+                    outline: none;
+                    font-family: "Montserrat", sans-serif;
+                    font-style: normal;
+                    font-weight: 400;
+                    font-size: 14px;
+                    line-height: 17px;
+                    display: flex;
+                    color: #9fa0a6;
+                    padding-left: 1rem;
+                    margin-bottom: 1rem;
+
+                    @media (max-width: 500px) {
+                        width: 100%;
+                    }
+                }
+
+                select {
+                    font-size: 14px;
+                }
+
+                label {
+                    font-family: "Montserrat", sans-serif;
+                    font-style: normal;
+                    font-weight: 500;
+                    font-size: 18px;
+                    line-height: 22px;
+                    display: flex;
+                    align-items: center;
+                    color: #6d728a;
+                    margin-bottom: 12px;
+
+                    @media (max-width: 500px) {
+                        font-size: 16px;
+                        line-height: 22px;
+                    }
+                }
+            }
+        }
+
+        .formLinks {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            a {
+                font-family: "Epilogue";
+                font-size: 18px;
+                color: var(--primary);
+                margin-top: 24px;
+                text-decoration: underline;
+                transition: filter 0.3s ease;
+
+                &:hover {
+                    filter: brightness(0.6);
+                }
+            }
+
+            button {
+                border: none;
+                color: #fff;
+                width: 100%;
+                height: 50px;
+                left: 574px;
+                top: 555px;
+                font-family: "Montserrat", sans-serif;
+                font-style: normal;
+                font-weight: 600;
+                font-size: 18px;
+                line-height: 22px;
+                text-align: center;
+                color: #ffffff;
+                background: #80e98a;
+                border-radius: 6px;
+                margin-top: 40px;
+                margin-bottom: 30px;
+                transition: background 0.3s ease;
+
+                &:hover {
+                    filter: brightness(0.9);
+                }
+            }
+        }
+    }
+}
+@media screen and (max-width: 800px) {
+    .login {
+        max-width: 95%;
+
+        img {
+            height: 80px !important;
+        }
+
+        .formLogin {
+            // border: 1px solid red;
+            max-width: 95%;
+            text-align: center;
+            input {
+                // max-width: 80%;
+                width: 90%;
+                margin: 0 auto;
+            }
+        }
+    }
+}
+
+#error {
+    -webkit-animation: shake-horizontal 0.8s
+        cubic-bezier(0.455, 0.03, 0.515, 0.955) both;
+    animation: shake-horizontal 0.8s cubic-bezier(0.455, 0.03, 0.515, 0.955)
+        both;
+}
+
+.logoHorizontal {
+    position: absolute;
+    top: 0;
+}
+
+@-webkit-keyframes shake-horizontal {
+    0%,
+    100% {
+        -webkit-transform: translateX(0);
+        transform: translateX(0);
+    }
+    10%,
+    30%,
+    50%,
+    70% {
+        -webkit-transform: translateX(-10px);
+        transform: translateX(-10px);
+    }
+    20%,
+    40%,
+    60% {
+        -webkit-transform: translateX(10px);
+        transform: translateX(10px);
+    }
+    80% {
+        -webkit-transform: translateX(8px);
+        transform: translateX(8px);
+    }
+    90% {
+        -webkit-transform: translateX(-8px);
+        transform: translateX(-8px);
+    }
+}
+@keyframes shake-horizontal {
+    0%,
+    100% {
+        -webkit-transform: translateX(0);
+        transform: translateX(0);
+    }
+    10%,
+    30%,
+    50%,
+    70% {
+        -webkit-transform: translateX(-10px);
+        transform: translateX(-10px);
+    }
+    20%,
+    40%,
+    60% {
+        -webkit-transform: translateX(10px);
+        transform: translateX(10px);
+    }
+    80% {
+        -webkit-transform: translateX(8px);
+        transform: translateX(8px);
+    }
+    90% {
+        -webkit-transform: translateX(-8px);
+        transform: translateX(-8px);
+    }
+}
+
+.round {
+    position: relative;
+
+    label {
+        border: 2px solid #7ed957;
+        // border-radius: 50%;
+        cursor: pointer;
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 18px;
+        height: 18px;
+        z-index: 1;
+    }
+
+    input[type="checkbox"] {
+        left: 0;
+        position: absolute;
+        z-index: 2;
+        opacity: 0;
+        cursor: pointer;
+
+        &:checked + label {
+            background-color: #7ed957;
+            border-color: #7ed957;
+
+            &:after {
+                opacity: 1;
+            }
+        }
+    }
+}

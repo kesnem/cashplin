@@ -1,0 +1,628 @@
+// @media screen and (min-width: 820px) {
+.container {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    h1 {
+        font-size: 24px;
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        line-height: 57.4px;
+    }
+
+    p {
+        font-size: 16px;
+        font-family: "Poppins", sans-serif;
+        line-height: 24px;
+        color: var(--black200);
+        opacity: 0.7;
+    }
+}
+.bannerHero {
+    // margin: 0;
+    // padding: 0;
+    background-image: url("/bannerAbout.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 80px;
+    height: 359px;
+    width: 100%;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+
+    h1 {
+        font-size: 40px;
+        color: var(--white);
+        font-family: "Poppins", sans-serif;
+    }
+    p {
+        font-size: 16px;
+        color: var(--white);
+        opacity: 1;
+        font-family: "Poppins", sans-serif;
+    }
+}
+.section1 {
+    margin-top: 120px;
+    margin-bottom: 120px;
+
+    display: flex;
+    flex-direction: row-reverse;
+    padding: 0px 112px;
+
+    .mainImg {
+        img {
+            height: 464px;
+            width: 412px;
+        }
+    }
+    .textSection1 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-self: center;
+        padding-right: 75px;
+        font-family: "Poppins", sans-serif;
+    }
+}
+.section2 {
+    // margin-bottom: 120px;
+    display: flex;
+    flex-direction: row;
+    padding: 0px 112px;
+
+    .mainImg {
+        img {
+            height: 464px;
+            width: 412px;
+        }
+    }
+    .textSection2 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-self: center;
+        padding-left: 75px;
+    }
+}
+.valuesSection {
+    display: flex;
+    flex-direction: row;
+    max-width: 1440px;
+    padding: 0 184px 120px 116px;
+
+    .contentValues {
+        padding: 115px 100px 0 0;
+        // margin-top: 115px;
+    }
+}
+// .section3 {
+//     margin-bottom: 120px;
+//     display: flex;
+//     flex-direction: row-reverse;
+//     padding: 0px 112px;
+
+//     .mainImg {
+//         img {
+//             height: 464px;
+//             width: 412px;
+//         }
+//     }
+// .textSection3 {
+//     display: flex;
+//     flex-direction: column;
+//     justify-content: center;
+//     align-self: center;
+//     padding-left: 75px;
+// }
+// .textAward {
+//     padding-top: 32px;
+//     display: flex;
+//     flex-direction: row;
+//     align-items: flex-start;
+//     img {
+//         padding-right: 12px;
+//     }
+// }
+// .contentText {
+//     display: flex;
+//     flex-direction: row;
+// }
+// }
+.bannerBackground {
+    padding: 38px 0 40px 40px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    height: 309px;
+    width: 90%;
+    background-image: url("/backgroundBanner.png");
+    background-position: center, center;
+    background-repeat: no-repeat, repeat;
+    background-size: cover;
+
+    .textBanner {
+        padding-top: 0;
+        margin: 0 auto; 
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-self: flex-start;
+
+        h1 {
+            font-size: 30px;
+            color: var(--white);
+        }
+
+        p {
+            color: var(--white);
+            line-height: 24px;
+            margin-bottom: -20px;
+            
+        }
+    }
+    .btn {
+        margin-top: 45px;
+        button {
+            background: var(--secondary);
+            border-radius: 50px;
+            border: transparent;
+            box-shadow: 2px 3px 5px rgba(185, 185, 184, 0.45);
+            color: var(--white);
+            font-family: "Epilogue";
+            font-size: 15px;
+            font-weight: 500;
+            height: 43px;
+            // outline: none;
+            width: 182px;
+            display: flex;
+
+            align-items: center;
+            justify-content: space-evenly;
+
+            &:hover {
+                filter: sepia(20%);
+            }
+        }
+    }
+}
+
+@media screen and (min-width: 631px) and (max-width: 1024px) {
+    .container {
+        max-width: 1024;
+        width: 100%;
+        .bannerHero {
+            background-image: url("/bannerAbout.svg");
+            background-repeat: no-repeat;
+            background-size: 1024px 359px;
+            margin-top: 28px;
+            height: 359px;
+            width: 100%;
+            display: flex;
+            text-align: center;
+            flex-direction: column;
+            justify-content: center;
+
+            h1 {
+                font-size: 40px;
+                color: var(--white);
+            }
+            p {
+                font-size: 16px;
+                color: var(--white);
+            }
+        }
+        .section2 {
+            padding: 32px;
+            display: flex;
+            flex-direction: row;
+
+            .mainImg {
+                img {
+                    height: 410px;
+                    width: 336px;
+                }
+            }
+            .textSection2 {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-self: center;
+                padding-left: 75px;
+                p {
+                    font-family: "Poppins", sans-serif;
+                    font-size: 16px;
+                    line-height: 24px;
+                    opacity: 0.7;
+                }
+                h1 {
+                    font-family: "Poppins", sans-serif;
+                    font-size: 24px;
+                    font-weight: 500;
+                    line-height: 36px;
+                    margin-bottom: 20px;
+                }
+            }
+        }
+
+        .bannerBackground {
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            height: 309px;
+            max-width: 960px;
+            width: 90%;
+            justify-content: space-between;
+            align-self: center;
+            align-items: center;
+            border-radius: 24px;
+
+            background-image: url("/vamos-juntos.png");
+            background-position: center, center;
+            background-repeat: no-repeat, repeat;
+            background-size: 960px;
+
+            .textBanner {
+                // width: 65%;
+                padding: 0 auto;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                h1 {
+                    font-size: 24px;
+                    color: var(--white);
+                    text-align: center;
+                    padding-top: 20px;
+                }
+
+                p {
+                    padding-left: 43px;
+                    color: var(--white);
+                    line-height: 24px;
+                    font-size: 16px;
+                    text-align: center;
+                }
+            }
+            button {
+                background: var(--secondary);
+                border-radius: 50px;
+                border: transparent;
+                box-shadow: 2px 3px 5px rgba(185, 185, 184, 0.45);
+                color: var(--white);
+                font-family: "Epilogue";
+                font-size: 15px;
+                font-weight: 500;
+                height: 43px;
+                outline: none;
+                width: 182px;
+                display: flex;
+                margin-bottom: 20px;
+
+                align-items: center;
+                justify-content: space-evenly;
+
+                &:hover {
+                    filter: sepia(20%);
+                }
+            }
+        }
+    }
+    .valuesSection {
+        display: flex;
+        flex-direction: row;
+        padding: 32px;
+        margin-bottom: 68px;
+
+        .contentValues {
+            p {
+                font-family: "Poppins", sans-serif;
+                font-size: 16px;
+                line-height: 24px;
+            }
+            h1 {
+                font-family: "Poppins", sans-serif;
+                font-size: 24px;
+                font-weight: 500;
+                line-height: 36px;
+                margin-bottom: 20px;
+            }
+        }
+        .imgValues {
+            img {
+                height: 433.5px;
+                width: 336px;
+            }
+        }
+    }
+    .section1 {
+        margin-top: 50px;
+        padding: 32px;
+
+        display: flex;
+        flex-direction: row-reverse;
+        padding: 0px 112px;
+
+        .mainImg {
+            img {
+                height: 384px;
+                width: 236px;
+            }
+        }
+        .textSection1 {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-self: center;
+            padding-right: 75px;
+
+            p {
+                font-family: "Poppins", sans-serif;
+                font-size: 16px;
+                line-height: 24px;
+            }
+            h1 {
+                font-family: "Poppins", sans-serif;
+                font-size: 24px;
+                font-weight: 500;
+                line-height: 36px;
+            }
+        }
+    }
+}
+.textBannerWeb {
+    display: none;
+}
+
+@media screen and (max-width: 630px) {
+    .container {
+        width: 100vw;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        overflow-y: hidden;
+        p {
+            font-size: 18px;
+            text-align: center;
+            font-weight: 400;
+            height: 318px;
+        }
+        h1 {
+            font-size: 27px;
+            text-align: center;
+            font-weight: 500;
+        }
+        .bannerHero {
+            // margin: 0;
+            // padding: 0;
+            background-image: url("/BannerHeroMobile.svg");
+            background-repeat: no-repeat;
+            background-size: contain;
+            margin-top: 48px;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            align-self: center;
+            justify-content: center;
+            padding: 23px 24px 0 24px;
+        }
+        h1 {
+            font-size: 24px;
+            color: var(--white);
+            font-family: "Poppins", sans-serif;
+            // padding-top: 23px;
+        }
+        p {
+            font-size: 12px;
+            line-height: 20px;
+            font-weight: normal;
+            color: var(--white);
+            opacity: 1;
+            text-align: center;
+            font-family: "Poppins", sans-serif;
+        }
+
+        .section2 {
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 0;
+            padding-bottom: 0;
+            margin-top: -100px;
+
+            .mainImg {
+                display: flex;
+                justify-content: flex-end;
+                img {
+                    height: 219px;
+                    width: 178px;
+                    margin-bottom: -30px;
+                }
+            }
+            .textSection2 {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-self: left;
+                padding: 0;
+                p {
+                    font-family: "Poppins", sans-serif;
+                    font-size: 14px;
+                    line-height: 22px;
+                    color: var(--black200);
+                    text-align: left;
+                    opacity: 0.7;
+                }
+                h1 {
+                    font-family: "Poppins", sans-serif;
+                    font-size: 24px;
+                    font-weight: 500;
+                    line-height: 28px;
+                    margin-bottom: 20px;
+                    color: var(--black200);
+                    text-align: left;
+                }
+            }
+        }
+        .valuesSection {
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column-reverse;
+            padding: 24px;
+            margin-bottom: 68px;
+            margin-top: 0;
+            padding-top: 0;
+
+            .contentValues {
+                p {
+                    font-family: "Poppins", sans-serif;
+                    font-size: 14px;
+                    line-height: 22px;
+                    color: var(--black200);
+                    text-align: left;
+                    opacity: 0.7;
+                }
+                h1 {
+                    font-family: "Poppins", sans-serif;
+                    font-size: 24px;
+                    font-weight: 500;
+                    line-height: 28px;
+                    margin-bottom: 20px;
+                    color: var(--black200);
+                    text-align: left;
+                }
+            }
+            .imgValues {
+                display: flex;
+                justify-content: flex-end;
+                img {
+                    height: 229px;
+                    width: 177.5px;
+                    margin-bottom: -100px;
+                    margin-top: -100px;
+                }
+            }
+        }
+        .bannerBackground {
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: space-between;
+            height: 358px;
+            max-width: 327px;
+            width: 100%;
+            background-image: url("/vamos-juntos-mobile.svg");
+            background-position: center, center;
+            background-repeat: no-repeat, repeat;
+            background-size: auto;
+
+            .textBanner {
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                margin-top: 48px;
+                max-height: 193px;
+                height: 100%;
+                h1 {
+                    font-size: 20px;
+                    line-height: 30px;
+                    color: var(--white);
+                    text-align: center;
+                    padding: 0;
+                    text-align: left;
+                    margin-bottom: 16px;
+                    font-weight: 500;
+                }
+
+                p {
+                    color: var(--white);
+                    line-height: 21px;
+                    font-size: 14px;
+                    font-weight: 600;
+                    padding: 0;
+                    text-align: left;
+                    margin-bottom: 0;
+                }
+            }
+            .btn {
+                padding: 0;
+                display: flex;
+                align-self: center;
+                button {
+                    margin: 0;
+                    background: var(--secondary);
+                    border-radius: 50px;
+                    border: transparent;
+                    box-shadow: 2px 3px 5px rgba(185, 185, 184, 0.45);
+                    color: var(--white);
+                    font-family: "Epilogue";
+                    font-size: 15px;
+                    font-weight: 500;
+                    height: 43px;
+                    outline: none;
+                    width: 182px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-evenly;
+                    margin-bottom: 48px;
+
+                    &:hover {
+                        filter: sepia(20%);
+                    }
+                }
+            }
+        }
+    }
+    .section1 {
+        margin-top: 0;
+        margin-bottom: 50px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+
+        .mainImg {
+            display: flex;
+            align-self: flex-end;
+            img {
+                height: 203px;
+                width: 178px;
+                margin-bottom: -34px;
+            }
+        }
+
+        .textSection1 {
+            // margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-self: right;
+
+            h1 {
+                font-family: "Poppins", sans-serif;
+                color: var(--black200);
+                text-align: left;
+                font-size: 20px;
+            }
+
+            p {
+                font-family: "Poppins", sans-serif;
+                color: var(--black200);
+                text-align: left;
+                font-size: 14px;
+                line-height: 22px;
+                opacity: 0.7;
+            }
+        }
+    }
+}

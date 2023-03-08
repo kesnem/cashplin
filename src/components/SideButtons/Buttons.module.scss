@@ -1,0 +1,24 @@
+.buttons {
+  position: fixed;
+  top: 21%;
+  right: 10px;
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  z-index: 1;
+  img {
+    cursor: pointer;
+    margin-right: 20px;
+    width: 60px;
+    height: 60px;
+  }  
+
+  @media (max-width: 768px) {
+    top: 40%;
+    img {
+      height: 40px;
+      width: 40px;
+      margin: 0;
+    }
+  }
+}

@@ -1,0 +1,345 @@
+.container {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 870px;
+    display: flex;
+    justify-content: center;
+    margin-top: 120px;
+    margin-bottom: 120px;
+    display: flex;
+    flex-direction: column;
+
+    p,
+    label {
+        font-family: "Montserrat";
+        font-size: 18px;
+        line-height: 20px;
+        font-weight: 400;
+        gap: 12px;
+        margin-bottom: 12px;
+        color: var(--text-simulator);
+    }
+
+    .card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+        width: 100%;
+        max-width: 870px;
+        height: 520px;
+        border-radius: 24px;
+        background: var(--white);
+        border: 1.5px solid var(--white300);
+        box-shadow: 2px -2px 14px rgba(91, 8, 156, 0.25),
+            17px 15px 15px rgba(91, 8, 156, 0.15);
+
+        .cardTopo {
+            display: flex;
+            flex-direction: row;
+            // justify-content: space-between;
+            align-self: flex-start;
+            width: 100%;
+
+            h1 {
+                display: block;
+                color: var(--primary);
+                font-size: 32px;
+                text-align: center;
+                padding-left: 30%;
+                padding-top: 23px;
+            }
+            .close {
+                padding: 23px 0 0 23px;
+                // display: block;
+                // align-items: left;
+                z-index: 1;
+                cursor: pointer;
+                height: 28px;
+                width: 28px;
+                img {
+                    height: 28px;
+                }
+            }
+        }
+
+        .content {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            .left {
+                display: flex;
+                flex-direction: column;
+                margin: 0 auto;
+                margin-left: 2rem;
+
+                h2 {
+                    font-family: "Montserrat";
+                    font-weight: 500;
+                    font-size: 24px;
+                    line-height: 29px;
+                    color: var(--primary);
+                    text-align: left;
+                    margin-bottom: 8px;
+                }
+
+                label {
+                    display: flex;
+                    align-items: center;
+                }
+
+                input {
+                    all: unset;
+                    display: inline-block;
+                    margin-right: 8px;
+                    border: 3px solid #711bb5;
+                    height: 20px;
+                    width: 20px;
+                    border-radius: 50%;
+
+                    &:checked {
+                        background-color: var(--primary);
+                    }
+                }
+            }
+        }
+        .right {
+            margin: 0 auto;
+            height: 100%;
+            width: 100%;
+            max-width: 342px;
+            // margin-right: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+
+            .imgSelectRadio {
+                img {
+                    width: 301px;
+                    height: 188px;
+                }
+            }
+        }
+
+        .divBtn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            button {
+                cursor: pointer;
+                width: 195px;
+                height: 48px;
+                border: 0;
+                box-sizing: border-box;
+                background: var(--secondary2);
+                border-radius: 6px;
+                color: var(--white);
+                font-family: "Epilogue";
+                font-weight: 700;
+                font-size: 18px;
+                line-height: 25px;
+                margin-top: 20px;
+                padding: 8px 20px;
+                margin-bottom: 33px;
+                &:hover {
+                    filter: contrast(180%);
+                }
+            }
+        }
+
+        img {
+            background: var(--white);
+            color: var(--white);
+        }
+    }
+}
+@media screen and (min-width: 768px) and (max-width: 860px) {
+    .container {
+        p {
+            font-size: 18px;
+            line-height: none;
+        }
+        h1 {
+            font-size: 34px;
+            line-height: none;
+        }
+        label {
+            font-size: 18px;
+            line-height: none;
+        }
+    }
+}
+
+@media screen and (max-width: 834px) {
+    .container {
+        width: 285px;
+        // height: 487px;
+        border-radius: 24px;
+        box-shadow: 2px -2px 14px rgba(91, 8, 156, 0.25),
+            17px 15px 15px rgba(91, 8, 156, 0.15);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 90%;
+        margin: 0 auto;
+        margin-top: 7rem;
+
+        .card {
+            display: flex;
+            flex-direction: column;
+
+            .cardTopo {
+                h1 {
+                    font-weight: 700;
+                }
+            }
+
+            .close {
+                left: 5px;
+                img {
+                    width: 20px;
+                    height: 20px;
+                }
+            }
+
+            .right {
+                width: 100%;
+                margin: 0;
+
+                p {
+                    display: none;
+                }
+
+                .purpleCard {
+                    width: 100%;
+                    border-radius: 42px;
+                    max-height: 40px;
+                    background: none;
+
+                    .divBtn {
+                        button {
+                            font-size: 14px;
+                            padding: 5px;
+                            height: 40px;
+                            border-width: 2px;
+                            line-height: inherit;
+                            margin-top: inherit;
+
+                            &:hover {
+                                background: var(--primary);
+                                color: var(--white);
+                            }
+                        }
+                    }
+                }
+            }
+
+            .content {
+                .left {
+                    width: 100%;
+                    margin: 0;
+                    margin-top: 50px;
+                    padding: 1rem;
+                    text-align: center;
+
+                    p,
+                    label {
+                        // font-size: 16px;
+                        // line-height: 22px;
+                    }
+
+                    label {
+                        margin: 1rem;
+                        text-align: left;
+                        input {
+                            width: 12px;
+                            height: 12px;
+                        }
+                    }
+
+                    h2 {
+                        margin-left: 0;
+                        line-height: 32px;
+                        line-height: 29px;
+                        font-weight: 700;
+                    }
+                }
+            }
+
+            .divBtn {
+                button {
+                    margin-bottom: 33px;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .container {
+        .card {
+            height: auto;
+
+            .cardTopo {
+                h1 {
+                    width: 100%;
+                    padding-left: 0;
+                    font-size: 18px;
+                    line-height: 26px;
+                    font-weight: 700;
+                }
+            }
+
+            .right {
+                .imgSelectRadio {
+                    img {
+                        width: 157px;
+                        height: 98px;
+                    }
+                }
+            }
+
+            .content {
+                flex-direction: column-reverse;
+                width: 100%;
+                padding: 15px;
+
+                .left {
+                    margin-left: 0;
+                    padding: 1rem 0;
+
+                    h2 {
+                        margin-left: 0;
+                        font-size: 16px;
+                        line-height: 24px;
+                        font-weight: 700;
+                    }
+
+                    p {
+                        text-align: start;
+                    }
+
+                    label {
+                        margin: 10px 0;
+                    }
+
+                    input {
+                        height: 12px;
+                        width: 12px;
+                    }
+                }
+            }
+
+            .divBtn {
+                button {
+                    font-weight: 700;
+                    font-size: 14px;
+                    line-height: 32px;
+                }
+            }
+        }
+    }
+}

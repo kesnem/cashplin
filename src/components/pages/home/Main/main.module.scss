@@ -1,0 +1,189 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    max-width: 1440px;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    padding: 0 112px;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: right;
+    width: 659px;
+    margin-top: 118px;
+    padding: 1rem;
+
+    h1 {
+        font-size: 40px;
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        line-height: 60px;
+    }
+
+    p {
+        font-family: "Poppins", sans-serif;
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 400;
+        // line-height: 43px;
+    }
+}
+
+.mainImg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 90px;
+    min-height: 472px;
+
+    img {
+        width: 100%;
+        min-width: 300px;
+    }
+}
+
+.btnMain {
+    padding-top: 34px;
+    button {
+        background: var(--secondary);
+        width: 309px;
+        height: 60px;
+        border-radius: 40px;
+        border: transparent;
+        font-family: "Poppins", sans-serif;
+        font-weight: 600;
+        font-size: 24px;
+        color: var(--white200);
+        transition: background 0.3s ease;
+
+        &:hover {
+            background: #37035f;
+        }
+    }
+}
+
+.textCards {
+    margin-top: 250px;
+    h1 {
+        font-size: 56px;
+        font-family: "Epilogue";
+        font-weight: 500;
+        line-height: 57.4px;
+        text-align: center;
+    }
+}
+@media screen and (min-width: 631px) and (max-width: 1024px) {
+    .container {
+        padding: 0;
+        display: flex;
+        flex-direction: row;
+        max-width: 1024px;
+        margin: 0 auto;
+        justify-content: center;
+        align-items: center;
+        padding: 0 32px;
+
+        .main {
+            flex-direction: column;
+            justify-content: center;
+            align-items: right;
+            max-width: 509px;
+            h1 {
+                font-size: 40px;
+                font-family: "Poppins", sans-serif;
+                font-weight: 600;
+                line-height: 50px;
+            }
+
+            p {
+                font-family: "Poppins", sans-serif;
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 24px;
+            }
+        }
+        .mainImg {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 90px;
+            max-height: 390px;
+
+            img {
+                width: 100%;
+                max-width: 330px;
+            }
+        }
+    }
+}
+@media screen and (max-width: 630px) {
+    .container {
+        padding: 0;
+        display: flex;
+        flex-direction: column-reverse;
+        max-width: 630px;
+        margin: 0 auto;
+        justify-content: center;
+        align-items: center;
+        padding: 0 32px;
+
+        .main {
+            flex-direction: column;
+            justify-content: center;
+            align-items: right;
+            max-width: 344px;
+            h1 {
+                font-size: 32px;
+                font-family: "Poppins", sans-serif;
+                font-weight: 600;
+                line-height: 48px;
+            }
+
+            p {
+                font-family: "Poppins", sans-serif;
+                font-size: 14px;
+                font-weight: 400;
+                line-height: 21px;
+            }
+        }
+        .mainImg {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 12px;
+            max-height: 275px;
+            height: 100%;
+            margin-bottom: -150px;
+
+            img {
+                width: 100%;
+                max-width: 252px;
+            }
+        }
+        .btnMain {
+            padding-top: 34px;
+            margin: 0 auto;
+            padding-left: 30%;
+            button {
+                background: var(--secondary);
+                width: 309px;
+                height: 60px;
+                border-radius: 40px;
+                border: transparent;
+                font-family: "Poppins", sans-serif;
+                font-weight: 600;
+                font-size: 24px;
+                color: var(--white200);
+                transition: background 0.3s ease;
+
+                &:hover {
+                    background: #37035f;
+                }
+            }
+        }
+    }
+}

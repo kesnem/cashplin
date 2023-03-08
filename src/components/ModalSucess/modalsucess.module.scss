@@ -1,0 +1,115 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Epilogue";
+    height: 100%;
+    width: 100%;
+    z-index: 999;
+    position: fixed;
+    background: rgba(0, 0, 0, 0.3);
+    top: 0;
+    right: 0;
+
+    .modal {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        max-width: 870px;
+        max-height: 698px;
+        height: 95%;
+        margin: 0 auto;
+        background: var(--white);
+        border-radius: 20px;
+        position: relative;
+        text-align: center;
+
+        .btnClose {
+            display: flex;
+            top: 0;
+            align-self: flex-start;
+            padding-left: 32px;
+            padding-top: 20px;
+        }
+        .imgSucess {
+            max-height: 326px;
+            height: 80%;
+
+            img {
+                width: 426px;
+                max-height: 366px;
+                height: 100%;
+            }
+        }
+        .contentFooter {
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            button {
+                width: 273px;
+                border-radius: 6px;
+                font-family: "Montserrat";
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 0;
+                margin-bottom: 32px;
+            }
+            h2 {
+                font-size: 32px;
+                font-family: "Montserrat";
+                line-height: 39px;
+                color: var(--primary);
+            }
+            p {
+                font-size: 24px;
+                line-height: 29px;
+                margin-bottom: 20px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .container {
+        .modal {
+            width: 90%;
+
+            .btnClose {
+                img {
+                    width: 20px;
+                    height: 20px;
+                }
+            }
+
+            .imgSucess {
+                max-height: unset;
+
+                img {
+                    max-height: unset;
+                    // height: 60%;
+
+                    height: 221px;
+                }
+            }
+
+            .contentFooter {
+                margin: 60px auto;
+
+                h2 {
+                    font-weight: 700;
+                    font-size: 24px;
+                    line-height: 30px;
+                }
+
+                p {
+                    font-size: 18px;
+                    line-height: 24px;
+                }
+            }
+        }
+    }
+}

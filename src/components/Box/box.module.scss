@@ -1,0 +1,117 @@
+.boxWrapper {
+  width: 99.5vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  h4 {
+    margin: 1rem 0 !important;
+  }
+
+  .box {
+    border-radius: 12px;
+    background: var(--white200);
+    font-family: "Epilogue", sans-serif;
+    padding: 1rem;
+    box-shadow: 0px 4px 10px rgba(19, 46, 80, 0.18);
+
+    .boxContent {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #711bb5;
+      flex: 1;
+
+      label {
+        position: relative;
+        cursor: pointer;
+
+        &:hover > .avatarImage {
+          opacity: 0.8;
+        }
+
+        input[type="file"] {
+          bottom: 30px;
+          opacity: 0;
+          position: absolute;
+        }
+      }
+
+      ul {
+        list-style: none;
+        width: 100%;
+
+        li {
+          min-height: 20px;
+          background: #ededed;
+          padding: 1rem;
+
+          border-radius: 4px;
+          cursor: pointer;
+          transition: background 0.3s ease 0s;
+
+          & + li {
+            margin-top: 1rem;
+          }
+
+          &:hover {
+            background: #e0e0e0;
+          }
+        }
+      }
+
+      .avatarImage {
+        width: 110px;
+        height: 110px;
+        border-radius: 5px;
+        background-image: url("https://cdn.pixabay.com/photo/2020/07/01/12/58/icon-5359553_1280.png");
+        background-position: center;
+        background-size: cover;
+        margin-bottom: 2rem;
+        transition: opacity 0.3s ease-out;
+      }
+
+      h4 {
+        font-size: 32px;
+        font-weight: 600;
+        margin-bottom: 5px;
+      }
+
+      span {
+        font-weight: 500;
+        font-size: 16px !important;
+      }
+    }
+  }
+
+  button {
+    background: var(--secondary);
+    width: 238px;
+    height: 43px;
+    border-radius: 84px;
+    border: transparent;
+    font-family: "Epilogue";
+    font-weight: 500;
+    font-size: 16px;
+    color: var(--white200);
+    margin-top: 50px;
+    transition: background 0.3s ease;
+
+    margin-bottom: 1rem;
+    &:hover {
+      background: var(--primary);
+    }
+  }
+
+  a {
+    text-decoration: underline;
+    &:hover {
+      filter: brightness(0.3);
+    }
+  }
+}
+
+.flex {
+  display: flex;
+}

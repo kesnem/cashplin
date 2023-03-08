@@ -1,0 +1,50 @@
+.contentModalDelete {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  h3 {
+    position: relative;
+    max-width: 100%;
+    padding: 0.8em 1em 0;
+    color: inherit;
+    font-size: 1.875em;
+    font-weight: 600;
+    text-align: center;
+    text-transform: none;
+    word-wrap: break-word;
+    color: #333333;
+    margin: 5px;
+  }
+  span {
+    margin: 1em 1.6em 0.3em;
+    padding: 0;
+    color: inherit;
+    font-size: 1.125em;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+    word-wrap: break-word;
+    word-break: break-word;
+  }
+  .row {
+    margin: 20px;
+    button {
+      font-family: sans-serif;
+      margin: 10px 10px;
+      border: 0;
+      border-radius: 0.25em;
+      background: initial;
+      background-color: #7066e0;
+      color: #fff;
+      font-size: 1em;
+      padding: 0.825em 1.1em;
+    }
+    .btnDelete {
+      background-color: var(--red);
+    }
+    .btnCancel {
+      background-color: rgb(48, 133, 214);
+    }
+  }
+}

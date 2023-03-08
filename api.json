@@ -1,0 +1,70 @@
+{
+  "retirement-organizations": [
+    {
+      "slug": "inss",
+      "uniqueRetirementOrganization": true,
+      "retirementOrganizations": [
+        {
+          "id": "702b7fbb-a969-4894-a47a-0a1f57b5ec37",
+          "name": "INSS",
+          "interestPerMonth": 1.15,
+          "termInMonths": 84
+        }
+      ]
+    },
+    {
+      "slug": "federal",
+      "uniqueRetirementOrganization": true,
+      "retirementOrganizations": [
+        {
+          "id": "91629bc5-7b06-43b4-8758-1dc8e0c131d6",
+          "name": "Governo do Brasil",
+          "interestPerMonth": 1.71,
+          "termInMonths": 96
+        }
+      ]
+    },
+    {
+      "slug": "estadual",
+      "uniqueRetirementOrganization": false,
+      "retirementOrganizations": [
+        {
+          "id": "0dbcb789-612c-42e2-a75a-be7b8e802a25",
+          "name": "Governo do Acre",
+          "interestPerMonth": 1.7,
+          "termInMonths": 96
+        },
+        {
+          "id": "d9f4fbb9-5a49-48ab-b993-761682fa82ce",
+          "name": "Prefeitura de Manaus",
+          "interestPerMonth": 1.89,
+          "termInMonths": 96
+        }
+      ]
+    },
+    {
+      "slug": "municipal",
+      "uniqueRetirementOrganization": false,
+      "retirementOrganizations": [
+        {
+          "id": "73f8a522-87a2-4e69-8453-f5df0810f38b",
+          "name": "Manausprev",
+          "interestPerMonth": 1.79,
+          "termInMonths": 84
+        },
+        {
+          "id": "240b56ce-8c9b-438b-8fd3-0eb604fcecc9",
+          "name": "Prefeitura de Boa Vista",
+          "interestPerMonth": 1.79,
+          "termInMonths": 96
+        },
+        {
+          "id": "f3639f3f-a35d-4618-a1a6-f089884f7bc8",
+          "name": "Prefeitura de Belém",
+          "interestPerMonth": 1.79,
+          "termInMonths": 96
+        }
+      ]
+    }
+  ]
+}

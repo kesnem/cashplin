@@ -1,0 +1,118 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    h1 {
+        font-size: 40px;
+        font-weight: 600;
+        color: var(--primary);
+        text-align: left;
+        font-family: "Poppins", sans-serif;
+    }
+    p {
+        text-align: left;
+        font-size: 16px;
+        color: var(--primary);
+        line-height: 24px;
+        margin-bottom: 40px;
+        font-family: "Poppins", sans-serif;
+    }
+    .spans {
+        img {
+            height: 20px;
+            margin-left: -6px;
+        }
+        span {
+            display: flex;
+            flex-direction: row;
+            color: var(--secondary);
+            margin-bottom: 10px;
+        }
+    }
+
+    .btn {
+        background: var(--primary);
+        border-radius: 50px;
+        border: transparent;
+        box-shadow: 2px 3px 5px rgba(185, 185, 184, 0.45);
+        color: var(--white);
+        font-family: "Poppins";
+        font-size: 15px;
+        font-weight: 500;
+        height: 43px;
+        outline: none;
+        width: 162px;
+        display: flex;
+        margin-bottom: 50px;
+
+        align-items: center;
+        justify-content: space-evenly;
+        cursor: pointer;
+
+        button {
+            background: transparent;
+            outline: none;
+            border: 0;
+            color: var(--white);
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        img {
+            height: 20px;
+            width: 20px;
+        }
+    }
+}
+.carousel-root {
+    .carousel .carousel-slider {
+        .slider-wraper .axis-horizontal {
+            display: none;
+        }
+    }
+}
+
+
+// @media screen and (min-width: 632px) and (max-width: 1024px) {
+
+// }
+@media screen and (max-width: 630px) {
+    .container {
+        .btn {
+            margin: 0 auto;
+            background: var(--primary);
+            border-radius: 50px;
+            border: transparent;
+            box-shadow: 2px 3px 5px rgba(185, 185, 184, 0.45);
+            color: var(--white);
+            font-family: "Poppins";
+            font-size: 12px;
+            font-weight: 500;
+            height: 40px;
+            outline: none;
+            width: 147px;
+            display: flex;
+            margin-bottom: 50px;
+
+            align-items: center;
+            justify-content: space-evenly;
+            cursor: pointer;
+
+            button {
+                background: transparent;
+                outline: none;
+                border: 0;
+                color: var(--white);
+                font-size: 12px;
+                font-weight: 500;
+            }
+
+            img {
+                height: 20px;
+                width: 20px;
+            }
+        }
+    }
+}

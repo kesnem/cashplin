@@ -1,0 +1,159 @@
+.section {
+  margin-top: 148px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 100%;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    margin-top: 10px;
+  }
+}
+
+.img {
+  margin-top: 135.04px;
+  margin-left: 34px;
+  padding: 8px;
+  padding-left: 50px;
+
+  img {
+    width: 100%;
+    height: 100%;
+  }
+
+  @media (max-width: 768px) {
+    img {
+      display: none;
+    }
+  }
+}
+
+.benefits {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  margin-top: 118px;
+  padding: 66px 98px;
+  border-radius: 190px 0px 0px 190px;
+  width: 60%;
+
+  h2 {
+    color: var(--white);
+    // text-align: center;
+    font-size: 52px;
+    top: 0;
+  }
+
+  @media (max-width: 768px) {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+
+    > div {
+      padding: 16px;
+    }
+
+    h2,
+    p,
+    span {
+      color: var(--black200);
+    }
+    h2 {
+      font-size: 22px;
+    }
+  }
+  @media (min-width: 768px) {
+    background-color: var(--purple90);
+  }
+}
+
+.list {
+  font-family: "Mukta";
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.65rem;
+  color: var(--white);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+
+  div {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    padding: 0;
+    margin: 16px 0;
+  }
+
+  img {
+    margin-right: 16px;
+    width: 33px;
+    height: 23px;
+  }
+
+  @media (max-width: 768px) {
+    display: flex;
+    flex-direction: column;
+
+    span {
+      font-size: 20px;
+      line-height: 22px;
+    }
+
+    div {
+      margin: 16px 0;
+    }
+  }
+}
+.btn {
+  padding-top: 32px;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  margin-bottom: 48px;
+
+  button {
+    background: var(--secondary);
+    width: 309px;
+    height: 60px;
+    border-radius: 40px;
+    border: transparent;
+    font-family: "Epilogue";
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--white200);
+    margin-top: 50px;
+
+    &:hover {
+      background: var(--primary)
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .btn {
+    padding-top: 32px;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 48px;
+
+    button {
+      background: var(--secondary);
+      width: 120px;
+      height: 30px;
+      border-radius: 84px;
+      border: transparent;
+      font-family: "Epilogue";
+      font-weight: 500;
+      font-size: 12px;
+      color: var(--white200);
+      margin-top: 50px;    
+    }
+  }
+}

@@ -1,0 +1,66 @@
+.center {
+    display: flex;
+    justify-content: center;
+}
+
+.divCards {
+    display: flex;
+    grid-template-columns: 1fr 1fr 1fr;
+    flex-direction: row;
+    margin-top: 101px;
+    max-width: 1440px;
+    margin: 0 auto;
+    justify-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.textCards {
+    margin-top: 100px;
+
+    // max-width: 80%;
+
+    h1 {
+        font-family: "Popins", sans-serif;
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 36px;
+        text-align: center;
+        color: var(--black200);
+        margin-bottom: 2rem;
+    }
+}
+.bankSection {
+    text-align: center;
+    margin-top: 210px;
+}
+
+@media (max-width: 800px) {
+    .divCards {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto;
+        // margin-top: 47px;
+        padding: 1rem;
+    }
+    .textCards {
+        margin-top: 50px;
+        h1 {
+            font-size: 20px;
+            font-family: "Poppins", sans-serif;
+            font-weight: 500;
+            line-height: 30px;
+            text-align: center;
+            color: var(--black200);
+            padding: 0 28px;
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .grid {
+        width: 100%;
+        flex-direction: column;
+    }
+}
